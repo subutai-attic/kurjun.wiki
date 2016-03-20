@@ -74,14 +74,26 @@ Welcome to the Kurjun wiki!
 
 # **Raw File REST API** **(TODO: Prettify)**
 
-Upload:                 `POST http://your-host:8081/kurjun/rest/file/upload`
+**Upload:**                `POST http://your-host:8081/kurjun/rest/file/upload`
 
-Delete:                 `DELETE http://your-host:8081/kurjun/rest/file/delete?id=<val>`
+**Delete:**                 `DELETE http://your-host:8081/kurjun/rest/file/delete?id=<val>`
 
-Get:                    `GET http://your-host:8081/kurjun/rest/file/get?id=<val>`
+**Get:**                    `GET http://your-host:8081/kurjun/rest/file/get?id=<val>`
 
-Info:                   `GET http://your-host:8081/kurjun/rest/file/info?name=<val>`
+**Info:**                   `GET http://your-host:8081/kurjun/rest/file/info?name=<val>`
 
-List:                   `GET http://your-host:8081/kurjun/rest/file/list`
+**List:**                   `GET http://your-host:8081/kurjun/rest/file/list`
 
 # **Deb REST API**
+
+**Upload:**                 POST http://your-host:8081/kurjun/rest/vapt/upload
+
+**Get release index:**      GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/Release
+
+**Get packages index:**     GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/contrib/binary-all/Packages
+
+**Get packages index:**     GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/main/binary-amd64/Packages
+
+**Get metadata list:**      GET http://your-host:8081/kurjun/rest/vapt/list
+
+**Get package:**            GET http://your-host:8081/kurjun/rest/vapt/pool/contrib/m/management/management_4.0.0-RC6_all.deb
