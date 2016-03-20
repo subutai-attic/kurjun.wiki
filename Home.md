@@ -71,3 +71,12 @@ Welcome to the Kurjun wiki!
 | Name          | Value                 |
 | ------------- |:---------------------:|
 | id            | fingerprint.md5       |
+
+# **Raw File REST API** **(TODO: Prettify)**
+Upload:                 `POST http://your-host:8081/kurjun/rest/file/upload`
+delete:                 `DELETE http://your-host:8081/kurjun/rest/file/delete?id=<val>`
+get:                    `GET http://your-host:8081/kurjun/rest/file/get?id=<val>`
+info:                   `GET http://your-host:8081/kurjun/rest/file/get?name=<val>`
+list:                   `GET http://your-host:8081/kurjun/rest/file/list`
+
+# **Deb REST API**
