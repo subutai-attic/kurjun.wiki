@@ -34,7 +34,9 @@ To download artifact:
 |md5|md5-checksum|
 
 *Method*: GET  
+
 *URL*: `http://your-host:8081/rest/kurjun/template/list`
+
 *Return*: Artifact metadata list
 
 
