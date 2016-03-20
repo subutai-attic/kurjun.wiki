@@ -86,14 +86,14 @@ Welcome to the Kurjun wiki!
 
 # **Deb REST API**
 
-**Upload:**                 POST http://your-host:8081/kurjun/rest/vapt/upload
+**Upload:**                 `POST http://your-host:8081/kurjun/rest/vapt/upload`
 
-**Get release index:**      GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/Release
+**Get release index:**      `GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/Release`
 
-**Get packages index:**     GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/contrib/binary-all/Packages
+**Get packages index:**     `GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/contrib/binary-all/Packages`
 
-**Get packages index:**     GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/main/binary-amd64/Packages
+**Get packages index:**     `GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/main/binary-amd64/Packages`
 
-**Get metadata list:**      GET http://your-host:8081/kurjun/rest/vapt/list
+**Get metadata list:**      `GET http://your-host:8081/kurjun/rest/vapt/list`
 
-**Get package:**            GET http://your-host:8081/kurjun/rest/vapt/pool/contrib/m/management/management_4.0.0-RC6_all.deb
+**Get package:**            `GET http://your-host:8081/kurjun/rest/vapt/pool/contrib/m/management/management_4.0.0-RC6_all.deb`
