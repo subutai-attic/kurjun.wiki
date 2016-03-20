@@ -2,7 +2,7 @@ Welcome to the Kurjun wiki!
 
 # **Tempalte REST API**
 
-To download artifact:
+**1. To download tempalte:**
 
 *Method*: GET  
 
@@ -16,12 +16,13 @@ To download artifact:
 | ------------- |:---------------------:|-------------------------------|
 | id            | fingerprint.md5       |fingerprint->owner fingerprint md5->file md5 checksum |
 
+**2. To get template info:**
 
 *Method*: GET  
 
 *URL*: `http://your-host:8081/rest/kurjun/template/info?`
 
-*Return*: Artifact metadata 
+*Return*: Template metadata 
 
 *Params*:
 
@@ -33,10 +34,40 @@ To download artifact:
 |type|json/text|
 |md5|md5-checksum|
 
+**3. To list public templates**
+
 *Method*: GET  
 
 *URL*: `http://your-host:8081/rest/kurjun/template/list`
 
-*Return*: Artifact metadata list
+*Return*: Template metadata list
 
+*Params*:
 
+| Name          | Value                 |
+| ------------- |:---------------------:|
+| repository    | repository            |
+
+**4. To upload new template**
+
+*Method*: POST
+
+*URL*: `http://your-host:8081/kurjun/rest/template/upload`
+
+*Params*:
+
+| Name          | Value                 |
+| ------------- |:---------------------:|
+| repository    | repository            |
+
+**5. To delete template**
+
+*Method*: DELETE
+
+*URL* : `http://your-host:8081/kurjun/rest/template/delete`
+
+*Params*: 
+
+| Name          | Value                 |
+| ------------- |:---------------------:|
+| id            | fingerprint.md5       |
