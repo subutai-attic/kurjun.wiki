@@ -19,10 +19,12 @@ War file can be deploy to Jetty
 Kurjun at first setup needs the Owner to be set (SuperUser). Kurjun-Owner will be set only once.
 
 1. Register User. 
+
  POST: url/rest/identity/user/add
  Params: key = PUBLIC-KEY
 
 2. Set Owner
+
  POST: url/rest/relations/owner/set
  Params: fingerprint = FINGERPRINT-OF-THE-OWNER
 
