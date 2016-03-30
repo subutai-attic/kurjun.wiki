@@ -20,7 +20,7 @@ Welcome to the Kurjun wiki!
 
 *Method*: GET  
 
-*URL*: `http://your-host:8081/rest/kurjun/template/info?`
+*URL*: `http://your-host:8338/rest/kurjun/template/info?`
 
 *Return*: Template metadata 
 
@@ -38,7 +38,7 @@ Welcome to the Kurjun wiki!
 
 *Method*: GET  
 
-*URL*: `http://your-host:8081/rest/kurjun/template/list`
+*URL*: `http://your-host:8338/rest/kurjun/template/list`
 
 *Return*: Template metadata list
 
@@ -52,7 +52,7 @@ Welcome to the Kurjun wiki!
 
 *Method*: POST
 
-*URL*: `http://your-host:8081/kurjun/rest/template/upload`
+*URL*: `http://your-host:8338/kurjun/rest/template/upload`
 
 *Params*:
 
@@ -64,7 +64,7 @@ Welcome to the Kurjun wiki!
 
 *Method*: DELETE
 
-*URL* : `http://your-host:8081/kurjun/rest/template/delete`
+*URL* : `http://your-host:8338/kurjun/rest/template/delete`
 
 *Params*: 
 
@@ -74,26 +74,26 @@ Welcome to the Kurjun wiki!
 
 # **Raw File REST API** **(TODO: Prettify)**
 
-**Upload:**                `POST http://your-host:8081/kurjun/rest/file/upload`
+**Upload:**                `POST http://your-host:8338/kurjun/rest/file/upload`
 
-**Delete:**                 `DELETE http://your-host:8081/kurjun/rest/file/delete?id=<val>`
+**Delete:**                 `DELETE http://your-host:8338/kurjun/rest/file/delete?id=<val>`
 
-**Get:**                    `GET http://your-host:8081/kurjun/rest/file/get?id=<val>`
+**Get:**                    `GET http://your-host:8338/kurjun/rest/file/get?id=<val>`
 
-**Info:**                   `GET http://your-host:8081/kurjun/rest/file/info?name=<val>`
+**Info:**                   `GET http://your-host:8338/kurjun/rest/file/info?name=<val>`
 
-**List:**                   `GET http://your-host:8081/kurjun/rest/file/list`
+**List:**                   `GET http://your-host:8338/kurjun/rest/file/list`
 
 # **Deb REST API**
 
-**Upload:**                 `POST http://your-host:8081/kurjun/rest/vapt/upload`
+**Upload:**                 `POST http://your-host:8338/kurjun/rest/deb/upload`
 
-**Get release index:**      `GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/Release`
+**Get release index:**      `GET http://your-host:8338/kurjun/rest/deb/dists/trusty/Release`
 
-**Get packages index:**     `GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/contrib/binary-all/Packages`
+**Get packages index:**     `GET http://your-host:8338/kurjun/rest/deb/dists/trusty/contrib/binary-all/Packages`
 
-**Get packages index:**     `GET http://your-host:8081/kurjun/rest/vapt/dists/trusty/main/binary-amd64/Packages`
+**Get packages index:**     `GET http://your-host:8338/kurjun/rest/deb/dists/trusty/main/binary-amd64/Packages`
 
-**Get metadata list:**      `GET http://your-host:8081/kurjun/rest/vapt/list`
+**Get metadata list:**      `GET http://your-host:8338/kurjun/rest/deb/list`
 
-**Get package:**            `GET http://your-host:8081/kurjun/rest/vapt/pool/contrib/m/management/management_4.0.0-RC6_all.deb`
+**Get package:**            `GET http://your-host:8338/kurjun/rest/deb/pool/contrib/m/management/management_4.0.0-RC6_all.deb`
