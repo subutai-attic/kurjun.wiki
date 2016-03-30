@@ -6,7 +6,7 @@ Welcome to the Kurjun wiki!
 
 *Method*: GET  
 
-*URL*: `http://your-host:8081/rest/kurjun/template/get?`
+*URL*: `http://your-host:8338/rest/kurjun/template/get?`
 
 *Return*: Artifact with matching id
 
