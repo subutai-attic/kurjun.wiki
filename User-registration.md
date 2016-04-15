@@ -1,4 +1,5 @@
 **Registration**
+
 1) Kurjun authorisation uses gpg key pairs, so first, you should have keys in your system. Generate it if you don't have one
 
 `gpg --gen-key`
